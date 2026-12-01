@@ -22,7 +22,7 @@
 "Paper Presentations (C)","",""
 "A Data-Flow Analysis Framework","","[Program Analysis](https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf) (Ch 4)"
 "More Flow Functions","","[Program Analysis](https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf) (Ch 5)"
-"Properties of Data-Flow Analysis","","[Program Analysis](https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf) (Ch 6)"
+"LLMs for Vulnerability Research","",""
 "Paper Presentations (D)","",""
 "Final Project Presentations (A)","",""
 "Final Project Presentations (B)","",""

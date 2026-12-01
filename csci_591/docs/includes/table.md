@@ -27,7 +27,7 @@ Date | Topic | Reading
 2026 Nov 19 (R) | More Flow Functions | [Program Analysis](https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf) (Ch 5)
 2026 Nov 24 (T) | Fall Break |
 2026 Nov 26 (R) | Fall Break |
-2026 Dec 01 (T) | Properties of Data-Flow Analysis | [Program Analysis](https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf) (Ch 6)
+2026 Dec 01 (T) | LLMs for Vulnerability Research | 
 2026 Dec 03 (R) | Paper Presentations (D) | 
 2026 Dec 08 (T) | Final Project Presentations (A) | 
 2026 Dec 10 (R) | Final Project Presentations (B) | 
